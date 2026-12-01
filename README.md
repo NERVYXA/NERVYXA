@@ -1,3 +1,5 @@
+# `NERVYXA.SYS`
+
 ```text
 ███╗   ██╗███████╗██████╗ ██╗   ██╗██╗   ██╗██╗  ██╗ █████╗
 ████╗  ██║██╔════╝██╔══██╗██║   ██║╚██╗ ██╔╝╚██╗██╔╝██╔══██╗
@@ -13,3 +15,45 @@
    ██║   ╚███╔███╔╝███████╗██║  ██║██║  ██╗██║██║ ╚████║╚██████╔╝
    ╚═╝    ╚══╝╚══╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝ ╚═════╝
 ```
+
+`PC ENTHUSIAST` / `TWEAKER` / `HARDWARE`
+
+---
+
+### `SYSTEM`
+
+```ini
+USER     = NERVYXA
+OS       = Windows
+FOCUS    = Tweaking
+INTEREST = Hardware / Performance / Software
+```
+
+### `HARDWARE`
+
+```yaml
+CPU:         —
+GPU:         —
+RAM:         —
+MOTHERBOARD: —
+STORAGE:     —
+```
+
+### `ENVIRONMENT`
+
+`Windows` · `PowerShell` · `VS Code` · `Git`
+
+### `INTERESTS`
+
+`PC Hardware` / `Windows Tweaking` / `Optimization` / `Customization`
+
+### `PROJECTS`
+
+`Coming soon.`
+
+---
+
+```text
+nervyxa@github:~$ _
+```
+
