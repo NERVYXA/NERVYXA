@@ -1,5 +1,3 @@
-# `NERVYXA.SYS`
-
 ```text
 ███╗   ██╗███████╗██████╗ ██╗   ██╗██╗   ██╗██╗  ██╗ █████╗
 ████╗  ██║██╔════╝██╔══██╗██║   ██║╚██╗ ██╔╝╚██╗██╔╝██╔══██╗
@@ -24,36 +22,17 @@
 
 ```ini
 USER     = NERVYXA
-OS       = Windows
+OS       = Windows PRO 26H2
 FOCUS    = Tweaking
-INTEREST = Hardware / Performance / Software
+INTEREST = Hardware / Performance / Software / Optimization
 ```
 
 ### `HARDWARE`
 
 ```yaml
-CPU:         —
-GPU:         —
-RAM:         —
-MOTHERBOARD: —
-STORAGE:     —
+CPU:         I5 12400f
+GPU:         RTX 3080
+RAM:         8x2gb ddr4 3600mhz
+MOTHERBOARD: B660M DS3H DDR4
+STORAGE:     1024+512gb
 ```
-
-### `ENVIRONMENT`
-
-`Windows` · `PowerShell` · `VS Code` · `Git`
-
-### `INTERESTS`
-
-`PC Hardware` / `Windows Tweaking` / `Optimization` / `Customization`
-
-### `PROJECTS`
-
-`Coming soon.`
-
----
-
-```text
-nervyxa@github:~$ _
-```
-
