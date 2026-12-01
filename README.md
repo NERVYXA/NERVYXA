@@ -16,7 +16,7 @@
 ### `SYSTEM`
 ```ini
 USER     = NERVYXA
-OS       = Windows PRO 26H2
+OS       = Windows 11 PRO 26H2
 FOCUS    = Tweaking
 INTEREST = Hardware / Performance / Software / Optimization
 ```
